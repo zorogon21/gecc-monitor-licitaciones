@@ -1,6 +1,36 @@
 {
   "licitaciones": [
     {
+      "ocid": "gto-estatal-2809",
+      "titulo": "Primera etapa de terminación de la construcción de infraestructura educativa en el Videobachillerato Capilla de Márquez con C.C.T. 11ETH0121T, ubicado en la localidad Capilla de Márquez en el municipio de Pénjamo, Gto.",
+      "descripcion": "Licitación Publica Federal — Clave: GEGTO/SOP/I3/PU/ED/OB/INFEDU/2026-163",
+      "comprador": "Secretaría de Obra Pública del Estado de Guanajuato",
+      "ubicacion": "Guanajuato",
+      "fecha_publicacion": "2026-11-23T06:00:00+00:00",
+      "fecha_limite": "",
+      "link": "https://sopguanajuato.mx/SEU/scaneosop/238120260001/LICITACION/PUB_A0CB6A3367555DB9F25B501B1.pdf",
+      "fuente": "Obra Pública del Estado de Guanajuato",
+      "categorias": [
+        "construccion_obra"
+      ],
+      "detectado_en": "2026-12-01T01:26:42.442924+00:00"
+    },
+    {
+      "ocid": "gto-estatal-2810",
+      "titulo": "Terminación de la construcción de la infraestructura educativa, en la escuela “Pascual Landín” con C.C.T. 11EPR0211F, ubicada en Avenida Continental y Europa s/n, col. Parques de la Noria, en el municipio de León Gto.",
+      "descripcion": "Licitación Publica Federal — Clave: GEGTO/SOP/I3/PU/ED/OB/INFEDU/2026-164",
+      "comprador": "Secretaría de Obra Pública del Estado de Guanajuato",
+      "ubicacion": "Guanajuato",
+      "fecha_publicacion": "2026-11-23T06:00:00+00:00",
+      "fecha_limite": "",
+      "link": "https://sopguanajuato.mx/SEU/scaneosop/208120260007/LICITACION/PUB_E3840C8042B58441D26C2D8F5.pdf",
+      "fuente": "Obra Pública del Estado de Guanajuato",
+      "categorias": [
+        "construccion_obra"
+      ],
+      "detectado_en": "2026-12-01T01:26:42.443190+00:00"
+    },
+    {
       "ocid": "gto-estatal-2806",
       "titulo": "Construcción de un Bachillerato Nacional Margarita Maza con C.C.T. 11DMM0006E, ubicado en el Fraccionamiento Residencial Panamericano, en el municipio de Celaya, Gto.",
       "descripcion": "Licitación Publica Federal — Clave: GEGTO/SOP/LP/PU/ED/OB/INFEDU/2026-159",
@@ -407,5 +437,5 @@
       "detectado_en": "2026-07-02T16:42:37.910160+00:00"
     }
   ],
-  "ultima_actualizacion": "2026-11-30T11:18:01.785665+00:00"
+  "ultima_actualizacion": "2026-12-01T01:27:57.111506+00:00"
 }
