@@ -1,6 +1,21 @@
 {
   "licitaciones": [
     {
+      "ocid": "uriangato-d3da03433c0a",
+      "titulo": "PRIMERA CONVOCATORIA LICITACION LPNP-MU-015-2026 PARA LA ADQUISICIÓN  DE CAMIONES COMPACTADORES DE BASURA",
+      "descripcion": "",
+      "comprador": "Municipio de Uriangato, Guanajuato",
+      "ubicacion": "Guanajuato",
+      "fecha_publicacion": "2026-12-18T00:00:00Z",
+      "fecha_limite": "",
+      "link": "https://uriangato.gob.mx/web/assets/descargables/convocatorias/1797641733_e34e85a8321bfb29a097.pdf",
+      "fuente": "Convocatorias y Licitaciones — Municipio de Uriangato",
+      "categorias": [
+        "maquinaria_pesada"
+      ],
+      "detectado_en": "2026-12-19T11:40:47.552120+00:00"
+    },
+    {
       "ocid": "gto-estatal-2809",
       "titulo": "Primera etapa de terminación de la construcción de infraestructura educativa en el Videobachillerato Capilla de Márquez con C.C.T. 11ETH0121T, ubicado en la localidad Capilla de Márquez en el municipio de Pénjamo, Gto.",
       "descripcion": "Licitación Publica Federal — Clave: GEGTO/SOP/I3/PU/ED/OB/INFEDU/2026-163",
@@ -362,5 +377,5 @@
       "detectado_en": "2026-07-02T16:42:37.910160+00:00"
     }
   ],
-  "ultima_actualizacion": "2026-12-19T04:29:14.165945+00:00"
+  "ultima_actualizacion": "2026-12-19T11:41:55.704433+00:00"
 }
