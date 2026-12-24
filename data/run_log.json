@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T23:25:42.594175+00:00",
-    "nivel": "error",
-    "mensaje": "Error al consultar el portal de Salamanca: <urlopen error timed out>"
-  },
-  {
-    "timestamp": "2026-12-17T23:26:49.342825+00:00",
-    "nivel": "error",
-    "mensaje": "Error al consultar el portal de Irapuato: <urlopen error timed out>"
-  },
-  {
-    "timestamp": "2026-12-17T23:26:52.135616+00:00",
-    "nivel": "error",
-    "mensaje": "Error al consultar el portal del Estado de Nuevo León: HTTP Error 403: Forbidden"
-  },
-  {
-    "timestamp": "2026-12-17T23:27:24.326550+00:00",
-    "nivel": "error",
-    "mensaje": "Error al consultar el portal del Municipio de San Luis Potosí: <urlopen error timed out>"
-  },
-  {
-    "timestamp": "2026-12-17T23:27:24.329181+00:00",
-    "nivel": "info",
-    "mensaje": "Corrida completada. Nuevas licitaciones relevantes: 0 federal, 829 Guanajuato estatal, 0 León, 4 Celaya, 1 Apaseo el Grande, 0 Salamanca, 7 Guanajuato capital, 1 Uriangato, 0 Irapuato, 5 San Pedro Garza García, 0 Nuevo León estatal, 0 SADM, 0 Querétaro municipio, 0 San Luis Potosí capital. Vencidas podadas: 847."
-  },
-  {
-    "timestamp": "2026-12-18T04:31:56.642821+00:00",
-    "nivel": "error",
-    "mensaje": "Error al descargar página 1 (federal): <urlopen error [Errno -2] Name or service not known>"
-  },
-  {
-    "timestamp": "2026-12-18T04:31:56.645242+00:00",
-    "nivel": "error",
-    "mensaje": "Error al descargar página 2 (federal): <urlopen error [Errno -2] Name or service not known>"
-  },
-  {
     "timestamp": "2026-12-18T04:31:56.646775+00:00",
     "nivel": "error",
     "mensaje": "Error al descargar página 3 (federal): <urlopen error [Errno -2] Name or service not known>"
@@ -998,5 +963,40 @@
     "timestamp": "2026-12-24T05:24:35.516856+00:00",
     "nivel": "info",
     "mensaje": "Corrida completada. Nuevas licitaciones relevantes: 0 federal, 829 Guanajuato estatal, 0 León, 4 Celaya, 1 Apaseo el Grande, 0 Salamanca, 5 Guanajuato capital, 1 Uriangato, 0 Irapuato, 5 San Pedro Garza García, 0 Nuevo León estatal, 0 SADM, 0 Querétaro municipio, 0 San Luis Potosí capital. Vencidas podadas: 845."
+  },
+  {
+    "timestamp": "2026-12-24T13:28:50.630313+00:00",
+    "nivel": "error",
+    "mensaje": "Error al descargar página 1 (federal): <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-24T13:28:50.680209+00:00",
+    "nivel": "error",
+    "mensaje": "Error al descargar página 2 (federal): <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-24T13:28:50.747614+00:00",
+    "nivel": "error",
+    "mensaje": "Error al descargar página 3 (federal): <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "timestamp": "2026-12-24T13:30:07.635030+00:00",
+    "nivel": "error",
+    "mensaje": "Error al consultar el portal de Irapuato: <urlopen error timed out>"
+  },
+  {
+    "timestamp": "2026-12-24T13:30:10.422669+00:00",
+    "nivel": "error",
+    "mensaje": "Error al consultar el portal del Estado de Nuevo León: HTTP Error 403: Forbidden"
+  },
+  {
+    "timestamp": "2026-12-24T13:30:41.337365+00:00",
+    "nivel": "error",
+    "mensaje": "Error al consultar el portal del Municipio de San Luis Potosí: <urlopen error timed out>"
+  },
+  {
+    "timestamp": "2026-12-24T13:30:41.362950+00:00",
+    "nivel": "info",
+    "mensaje": "Corrida completada. Nuevas licitaciones relevantes: 0 federal, 829 Guanajuato estatal, 0 León, 4 Celaya, 1 Apaseo el Grande, 0 Salamanca, 6 Guanajuato capital, 1 Uriangato, 0 Irapuato, 5 San Pedro Garza García, 0 Nuevo León estatal, 0 SADM, 0 Querétaro municipio, 0 San Luis Potosí capital. Vencidas podadas: 846."
   }
 ]
