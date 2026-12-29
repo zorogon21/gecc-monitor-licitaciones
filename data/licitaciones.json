@@ -1,6 +1,21 @@
 {
   "licitaciones": [
     {
+      "ocid": "celaya-licitacion-de-caracter-publica-nacional-presencial-por-partidas-lpnp-mce-18-2026-adquisicion-de-materiales-electricos-y-electronicos-para-el-mantenimiento-anual-del-alumbrado-publico-del-muni",
+      "titulo": "LICITACIÓN DE CARÁCTER PÚBLICA NACIONAL PRESENCIAL POR PARTIDAS LPNP-MCE-18-2026 “ADQUISICIÓN DE MATERIALES ELÉCTRICOS Y ELECTRÓNICOS PARA EL MANTENIMIENTO ANUAL DEL ALUMBRADO PÚBLICO DEL MUNICIPIO DE CELAYA GTO. PARA EL EJERCICIO 2026”",
+      "descripcion": "",
+      "comprador": "Municipio de Celaya, Guanajuato",
+      "ubicacion": "Guanajuato",
+      "fecha_publicacion": "2026-10-30T00:00:00+00:00",
+      "fecha_limite": "",
+      "link": "https://www.celaya.gob.mx/consultas/licitacion-de-caracter-publica-nacional-presencial-por-partidas-lpnp-mce-18-2026-adquisicion-de-materiales-electricos-y-electronicos-para-el-mantenimiento-anual-del-alumbrado-publico-del-muni/",
+      "fuente": "Licitaciones y Convocatorias — Presidencia Municipal de Celaya",
+      "categorias": [
+        "alumbrado_luminarias"
+      ],
+      "detectado_en": "2026-12-29T09:14:38.903710+00:00"
+    },
+    {
       "ocid": "uriangato-d3da03433c0a",
       "titulo": "PRIMERA CONVOCATORIA LICITACION LPNP-MU-015-2026 PARA LA ADQUISICIÓN  DE CAMIONES COMPACTADORES DE BASURA",
       "descripcion": "",
@@ -332,5 +347,5 @@
       "detectado_en": "2026-07-02T16:42:37.910160+00:00"
     }
   ],
-  "ultima_actualizacion": "2026-12-29T00:33:45.019508+00:00"
+  "ultima_actualizacion": "2026-12-29T09:16:12.328165+00:00"
 }
