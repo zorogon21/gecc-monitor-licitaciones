@@ -181,21 +181,6 @@
       "detectado_en": "2026-11-06T02:04:52.872508+00:00"
     },
     {
-      "ocid": "gto-estatal-2799",
-      "titulo": "Construcción del área de Radioterapia en el Hospital General León",
-      "descripcion": "Licitación Publica Estatal — Clave: SOP/LP/PU/ED/OB/ISAPEG/2026-155",
-      "comprador": "Secretaría de Obra Pública del Estado de Guanajuato",
-      "ubicacion": "Guanajuato",
-      "fecha_publicacion": "2026-10-30T06:00:00+00:00",
-      "fecha_limite": "",
-      "link": "",
-      "fuente": "Obra Pública del Estado de Guanajuato",
-      "categorias": [
-        "construccion_obra"
-      ],
-      "detectado_en": "2026-11-03T19:16:14.812339+00:00"
-    },
-    {
       "ocid": "salamanca-075186703aea",
       "titulo": "CONVOCATORIA ADQUISICIÓN SEGUNDA DE LUMINARIAS LED SMD 100W PARA EL MUNICIPIO DE SALAMANCA, GUANAJUATO",
       "descripcion": "Reglamento de Contrataciones Poblicas para el Municipio de Salamanca, Guanajuato, convoca a los interesados a participar...",
@@ -332,5 +317,5 @@
       "detectado_en": "2026-07-02T16:42:37.910160+00:00"
     }
   ],
-  "ultima_actualizacion": "2026-12-30T05:32:28.776893+00:00"
+  "ultima_actualizacion": "2026-12-30T13:53:52.010267+00:00"
 }
